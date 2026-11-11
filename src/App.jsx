@@ -60,8 +60,8 @@ function App() {
                   </a>{" "}
                 </p>
                 <p>
-                  <a href="mailto:hello@toothandnail.xyz">
-                    hello@toothandnail.xyz
+                  <a href="mailto:jack@toothandnail.xyz">
+                    jack@toothandnail.xyz
                   </a>
                 </p>
               </div>
@@ -123,7 +123,7 @@ function App() {
             <a href="https://www.instagram.com/jackadaktal/">@jackadaktal</a>
           </p>
           <p className="ml-2">
-            <a href="mailto:hello@toothandnail.xyz">hello@toothandnail.xyz</a>
+            <a href="mailto:jack@toothandnail.xyz">jack@toothandnail.xyz</a>
           </p>
         </Section> */}
       </div>
