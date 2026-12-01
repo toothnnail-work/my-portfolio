@@ -8,11 +8,8 @@ const puppetTheater = Array.from({ length: 38 }, (_, i) => ({
   alt: `Puppet Theater ${i + 1}`,
 }));
 
-// Newest images (25 to 29) are shown first, then the original 1 to 18.
-const shellCorpOrder = [
-  25, 26, 27, 28, 29,
-  ...Array.from({ length: 18 }, (_, i) => i + 1),
-, 19, 20, 21, 22, 23, 24];
+// Newest images (30 to 43) are shown first, then 1 to 24.
+const shellCorpOrder = [...Array.from({ length: 14 }, (_, i) => i + 30), ...Array.from({ length: 24 }, (_, i) => i + 1)];
 const shellCorp = shellCorpOrder.map((n) => ({
   src: `${BASE}/Shell+Corp/${n}.png`,
   alt: `Shell Corp ${n}`,
