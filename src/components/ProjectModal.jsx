@@ -29,8 +29,12 @@ export default function ProjectModal({ photos, index, client, onClose, onPrev, o
   const info = client ? CLIENTS[client] : null;
   const piece = client ? findPiece(client, photo.n) : null;
 
+  // Every image of this piece from projects.js, even ones not shown in the row
   const pieceShots = piece
-    ? photos.filter((p) => piece.images.includes(p.n)).map((p) => ({ src: p.src, thumb: p.src, alt: p.alt }))
+    ? piece.images.map((n) => {
+        const src = photo.src.replace(/\/\d+(\.\w+)$/, `/${n}$1`);
+        return { src, thumb: src, alt: `${piece.title} ${n}` };
+      })
     : [];
 
   const [storeShots, setStoreShots] = useState([]);
