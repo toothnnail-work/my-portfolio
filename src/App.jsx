@@ -5,7 +5,6 @@ import FullScreenSection from "./components/FullScreenSection";
 // import Library from "./components/Library";
 import SidescrollingPhotographyPage from "./components/SidescrollingPhotographyPage";
 import SidescrollingGraphicsPage from "./components/SidescrollingGraphicsPage";
-import PhotographyGridPage from "./components/PhotographyGridPage";
 import PleasuresNowPage from "./components/PleasuresNowPage";
 
 function App() {
@@ -14,10 +13,9 @@ function App() {
   const sections = [
     { id: "home", label: "Home" },
     // { id: "library", label: "Library" },
-    { id: "cut-and-sew", label: "Cut And Sew" },
     { id: "pleasures-now", label: "Pleasures Now" },
+    { id: "cut-and-sew", label: "Cut And Sew" },
     { id: "graphic-design", label: "Graphic Design" },
-    { id: "miscellaneous", label: "Miscellaneous" },
     // { id: "contact", label: "Contact" },
   ];
 
@@ -35,7 +33,7 @@ function App() {
       <LegendNav sections={sections} onToggle={setSidebarOpen} />
 
       <div
-        className={`transition-all duration-300 flex-1 ${
+        className={`transition-all duration-300 flex-1 min-w-0 ${
           sidebarOpen ? "ml-32 sm:ml-52" : "ml-0 sm:ml-5"
         }`}
       >
@@ -101,21 +99,18 @@ function App() {
           <GraphicsPage />
         </Section> */}
 
-        <Section id="cut-and-sew">
-          <SidescrollingPhotographyPage />
-        </Section>
-
         <Section id="pleasures-now">
           <PleasuresNowPage />
+        </Section>
+
+        <Section id="cut-and-sew">
+          <SidescrollingPhotographyPage />
         </Section>
 
         <Section id="graphic-design">
           <SidescrollingGraphicsPage />
         </Section>
 
-        <Section id="miscellaneous">
-          <PhotographyGridPage />
-        </Section>
 
         {/* <Section id="contact">
           <h2 className="ml-2 text-4xl font-semibold mb-2">Contact</h2>
