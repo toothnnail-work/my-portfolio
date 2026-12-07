@@ -43,7 +43,7 @@ export const CLIENTS = {
   },
   pleasures: {
     name: "Pleasures Now",
-    title: "Freelance Graphic Designer",
+    title: "Freelance Designer",
     years: "2024 to now",
     role: "Graphic design. The Pleasures team handles tech packs and production.",
     summary:
