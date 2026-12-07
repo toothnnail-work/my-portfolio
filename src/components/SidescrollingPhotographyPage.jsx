@@ -1,4 +1,5 @@
 import SidescrollingPhotoGallery from "./SidescrollingPhotoGallery";
+import { CLIENTS } from "../data/projects";
 
 const BASE =
   "https://jackweaklyportfolio.s3.us-east-2.amazonaws.com/New+Portfolio";
@@ -7,7 +8,7 @@ const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 
 // Each client is split into groups. "images" are the file numbers in that
 // client's S3 folder, in the order they show. "subtitle" is optional.
-const CLIENT_GROUPS = [
+export const CLIENT_GROUPS = [
   {
     client: "puppetTheater",
     name: "Puppet Theater",
@@ -66,22 +67,20 @@ function SubGroup({ client, folder, label, group }) {
   );
 }
 
-// Each client is one row. The row scrolls sideways and snaps to the start
-// of each collection box.
-export default function EcomPhotographs() {
+// One section per client: name, my title, then one row that scrolls
+// sideways and snaps to the start of each collection box.
+export default function ClientPage({ client }) {
+  const c = CLIENT_GROUPS.find((x) => x.client === client);
+  const info = CLIENTS[client];
   return (
     <div className="min-w-0">
-      <h2 className="text-4xl font-semibold mb-6 ml-2">Cut And Sew</h2>
-      {CLIENT_GROUPS.map((c) => (
-        <div key={c.client} className="mb-6 min-w-0">
-          <h4 className="text-xl font-semibold mb-4 ml-2">{c.name}</h4>
-          <div className="flex gap-3 overflow-x-auto snap-x snap-mandatory scroll-px-2 px-2 pb-4 min-w-0">
-            {c.groups.map((g) => (
-              <SubGroup key={g.name} client={c.client} folder={c.folder} label={c.name} group={g} />
-            ))}
-          </div>
-        </div>
-      ))}
+      <h2 className="text-4xl font-semibold ml-2">{c.name}</h2>
+      <p className="text-lg text-neutral-500 dark:text-neutral-300 ml-2 mt-1 mb-6">{info.title}</p>
+      <div className="flex gap-3 overflow-x-auto snap-x snap-mandatory scroll-px-2 px-2 pb-4 min-w-0">
+        {c.groups.map((g) => (
+          <SubGroup key={g.name} client={c.client} folder={c.folder} label={c.name} group={g} />
+        ))}
+      </div>
     </div>
   );
 }
