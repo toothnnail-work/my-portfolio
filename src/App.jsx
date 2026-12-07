@@ -76,7 +76,7 @@ function App() {
                 </p>
               </div>
 
-              <div className="d-flex flex-col gap-3 py-5">
+              <div className="flex flex-wrap justify-center gap-x-1 gap-y-2 px-4 py-5">
                 {sections.map((section, idx) => (
                   <button
                     key={section.id}
