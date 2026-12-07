@@ -22,7 +22,7 @@ export const CLIENTS = {
     years: "2024 to now",
     role: FULL_ROLE,
     summary:
-      "New York menswear label. I design every garment and graphic, with drops of 2 to 4 styles about every two weeks. Popular pieces sell out within an hour.",
+      "Los Angeles menswear label. I design every garment and graphic, with drops of 2 to 4 styles about every two weeks. Popular pieces sell out within an hour.",
     store: "https://theshellcorp.com",
   },
   roseInGoodFaith: {
@@ -106,7 +106,7 @@ export const PIECES = [
   { client: "puppetTheater", title: "Punk Wash Sweatsuit", images: [35, 36], handles: ["punk-wash-sweatsuit-top", "punk-wash-sweatsuit-bottom"] },
   { client: "puppetTheater", title: "Gruppo Teatro Punk Tee", images: [37, 38], handles: ["gruppo-teatro-cropped-tee"] },
 
-  // Puppet Theater: Act II
+  // Puppet Theater: Past Designs (older drops)
   { client: "puppetTheater", title: "Piped Lux Club Shorts", images: [21, 22, 23, 24], handles: ["piped-lux-club-shorts-black", "piped-lux-club-shorts-white"] },
 
   // Puppet Theater: Past Designs (no store links)
@@ -118,6 +118,8 @@ export const PIECES = [
   { client: "elizabethBay", title: "Notebook Longsleeve", images: [11, 12] },
   { client: "elizabethBay", title: "Physical Touch Tee and Shorts", images: [13, 14, 15] },
   { client: "elizabethBay", title: "Quality Time Tee", images: [16, 17] },
+  { client: "elizabethBay", title: "Late Checkout Set", images: [1, 2, 3, 4] },
+  { client: "elizabethBay", title: "The Perfect Airport Set", images: [5, 6, 7, 8, 9, 10] },
 
   // Rose In Good Faith
   { client: "roseInGoodFaith", title: "InuYasha 25th Anniversary Collaboration", images: [1, 2, 3, 4, 5] },
