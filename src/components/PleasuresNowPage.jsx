@@ -12,7 +12,7 @@ export default function PleasuresNowPage() {
   return (
     <div>
       <h2 className="text-4xl font-semibold mb-6 ml-2">Pleasures Now</h2>
-      <SidescrollingPhotoGallery photos={pleasuresNow} />
+      <SidescrollingPhotoGallery photos={pleasuresNow} client="pleasures" />
     </div>
   );
 }
