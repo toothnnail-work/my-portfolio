@@ -1,7 +1,7 @@
 import { useState, useCallback } from "react";
 import ProjectModal from "./ProjectModal";
 
-export default function SidescrollingPhotoGallery({ photos, client }) {
+export default function SidescrollingPhotoGallery({ photos, client, inline = false }) {
   const [activeIndex, setActiveIndex] = useState(null);
 
   // Image number in the S3 folder, used to look up the piece in projects.js
@@ -22,8 +22,8 @@ export default function SidescrollingPhotoGallery({ photos, client }) {
 
   return (
     <>
-      {/* horizontal gallery */}
-      <div className="ml-2 flex overflow-x-auto gap-2 pb-4">
+      {/* horizontal gallery; "inline" lets a parent row do the scrolling */}
+      <div className={inline ? "flex gap-2" : "ml-2 flex overflow-x-auto gap-2 pb-4"}>
         {items.map((photo, index) => (
           <img
             key={index}
