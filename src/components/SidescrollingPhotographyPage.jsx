@@ -24,10 +24,10 @@ const CLIENT_GROUPS = [
     name: "Shell Corp.",
     folder: "Shell+Corp",
     groups: [
-      { name: "Unlucky's Casino", subtitle: "Fall 2026", images: [37, 38, 39, 40, 41, 42, 31, 32, 33, 34, 35, 36, 30, 43, 29] },
+      { name: "Unlucky's Casino", subtitle: "Fall 2026", images: [37, 38, 39, 40, 41, 42, 31, 32, 33, 34, 35, 36, 25, 26, 27, 28, 30, 43, 29] },
       { name: "All Nighters", subtitle: "FW 2025", images: range(1, 6) },
       { name: "Brick City Masons", subtitle: "Summer 2026", images: [...range(7, 10), 19, 20, ...range(21, 24)] },
-      { name: "Past Designs", images: [...range(11, 18), ...range(25, 28)] },
+      { name: "Past Designs", images: range(11, 18) },
     ],
   },
   {
