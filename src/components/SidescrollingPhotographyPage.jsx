@@ -8,6 +8,9 @@ const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 
 // Each client is split into groups. "images" are the file numbers in that
 // client's S3 folder, in the order they show. "subtitle" is optional.
+// Shell Corp and Puppet Theater show one image per piece, alternating
+// flatlay and on body (or a detail shot when there is no on body photo).
+// Clicking opens every image of that piece listed in projects.js.
 export const CLIENT_GROUPS = [
   {
     client: "puppetTheater",
@@ -15,9 +18,9 @@ export const CLIENT_GROUPS = [
     folder: "Puppet+Theater",
     groups: [
       { name: "Act V", images: range(39, 48) },
-      { name: "Act IV", subtitle: "L'amour Est Bleu", images: [1, 2, 3, 6, 7, 8, 9, 10, 11, 12, 15, 16, 17, 18, 19, 20, 25, 26, 27] },
-      { name: "Act III", images: [4, 5, 13, 14, 30, 31, 32, 33, 34, 35, 36, 37, 38] },
-      { name: "Past Designs", images: [21, 22, 23, 24, 28, 29] },
+      { name: "Act IV", subtitle: "L'amour Est Bleu", images: [1, 8, 9, 16, 17, 27] },
+      { name: "Act III", images: [4, 14, 30, 34, 35, 38] },
+      { name: "Past Designs", images: [28, 22] },
     ],
   },
   {
@@ -25,10 +28,10 @@ export const CLIENT_GROUPS = [
     name: "Shell Corp.",
     folder: "Shell+Corp",
     groups: [
-      { name: "Unlucky's Casino", subtitle: "Fall 2026", images: [37, 38, 39, 40, 41, 42, 31, 32, 33, 34, 35, 36, 25, 26, 27, 28, 30, 43, 29] },
-      { name: "All Nighters", subtitle: "FW 2025", images: range(1, 6) },
-      { name: "Brick City Masons", subtitle: "Summer 2026", images: [...range(7, 10), 19, 20, ...range(21, 24)] },
-      { name: "Past Designs", images: range(11, 18) },
+      { name: "Unlucky's Casino", subtitle: "Fall 2026", images: [37, 42, 31, 36, 25, 28, 29, 30] },
+      { name: "All Nighters", subtitle: "FW 2025", images: [1, 4, 5] },
+      { name: "Brick City Masons", subtitle: "Summer 2026", images: [7, 23, 19] },
+      { name: "Past Designs", images: [11, 14, 15, 18] },
     ],
   },
   {
