@@ -47,7 +47,7 @@ export const CLIENTS = {
     years: "2024 to now",
     role: "Graphic design. The Pleasures team handles tech packs and production.",
     summary:
-      "I pitch seasonal graphic collections to the Pleasures design team. About five designs sell per pitch, and the first are in production for FW26.",
+      "I pitch seasonal graphic collections to the Pleasures design team. About five designs sell per pitch, and the first were produced for FW26.",
   },
 };
 
