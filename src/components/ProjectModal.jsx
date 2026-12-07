@@ -77,7 +77,7 @@ export default function ProjectModal({ photos, index, client, onClose, onPrev, o
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-white bg-opacity-95 flex items-center justify-center px-2 pb-2 pt-16 md:p-6"
+      className="fixed top-0 left-0 w-full h-[100dvh] z-50 bg-white bg-opacity-95 flex items-center justify-center px-2 pt-16 pb-[max(0.5rem,env(safe-area-inset-bottom))] md:p-6"
       onClick={onClose}
     >
       <div
@@ -108,7 +108,7 @@ export default function ProjectModal({ photos, index, client, onClose, onPrev, o
         </div>
 
         {/* details */}
-        <div className="md:w-2/5 p-5 md:p-7 md:overflow-y-auto md:max-h-[90vh] text-sm leading-relaxed">
+        <div className="md:w-2/5 p-5 pb-10 md:p-7 md:overflow-y-auto md:max-h-[90vh] text-sm leading-relaxed">
           <button
             onClick={onClose}
             aria-label="Close"
@@ -161,7 +161,7 @@ export default function ProjectModal({ photos, index, client, onClose, onPrev, o
               href={storeLink}
               target="_blank"
               rel="noreferrer"
-              className="inline-block underline text-neutral-700 hover:text-black"
+              className="inline-block py-3 underline text-neutral-700 hover:text-black"
             >
               See it on the store
             </a>
