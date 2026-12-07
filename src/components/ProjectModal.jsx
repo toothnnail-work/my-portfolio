@@ -77,11 +77,11 @@ export default function ProjectModal({ photos, index, client, onClose, onPrev, o
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-white bg-opacity-95 flex items-center justify-center p-2 md:p-6"
+      className="fixed inset-0 z-50 bg-white bg-opacity-95 flex items-center justify-center px-2 pb-2 pt-16 md:p-6"
       onClick={onClose}
     >
       <div
-        className="relative bg-white w-full max-w-6xl max-h-[95vh] overflow-y-auto md:overflow-hidden rounded-lg shadow-2xl flex flex-col md:flex-row"
+        className="relative bg-white w-full max-w-6xl max-h-[calc(100dvh-5rem)] md:max-h-[95vh] overflow-y-auto md:overflow-hidden rounded-lg shadow-2xl flex flex-col md:flex-row"
         onClick={(e) => e.stopPropagation()}
       >
         {/* main image */}
@@ -112,7 +112,7 @@ export default function ProjectModal({ photos, index, client, onClose, onPrev, o
           <button
             onClick={onClose}
             aria-label="Close"
-            className="absolute top-3 right-4 text-xl text-neutral-500 hover:text-black"
+            className="fixed md:absolute top-3 right-3 md:right-4 z-[60] w-12 h-12 md:w-auto md:h-auto flex items-center justify-center rounded-full bg-white shadow-md md:shadow-none md:bg-transparent text-xl text-neutral-700 md:text-neutral-500 hover:text-black"
           >
             ✕
           </button>
