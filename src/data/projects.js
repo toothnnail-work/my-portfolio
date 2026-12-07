@@ -63,6 +63,8 @@ export const PIECES = [
   { client: "shellCorp", title: "Fixer 4.0 Pant", images: [30, 43], handles: ["fixer-4-0-pant-black", "fixer-4-0-pant-navy"],
     note: "Relaxed straight leg in a cotton, nylon and spandex blend, with concealed waistband adjusters, a snake belt loop chain and a different slogan embroidered on each fly." },
   { client: "shellCorp", title: "Double Down RFA Swim Shorts", images: [29], handles: ["double-down-swim-shorts"] },
+  { client: "shellCorp", title: "The Perfect Dress Shirt V2", images: [25, 26], handles: ["the-perfect-dress-shirt-v2-white"] },
+  { client: "shellCorp", title: "Diamond Back Button Up", images: [27, 28], handles: ["diamond-back-shortsleeve-shirt"] },
 
   // Shell Corp: All Nighters
   { client: "shellCorp", title: "Night Owl Jacket, Red Wine", images: [1, 2], handles: ["night-owl-vegan-leather-jacket-wine-red"] },
@@ -79,8 +81,6 @@ export const PIECES = [
   { client: "shellCorp", title: "Pegasus Drifter Jacket", images: [13, 14] },
   { client: "shellCorp", title: "Drifter Button Up", images: [15, 16] },
   { client: "shellCorp", title: "Drifter Denim", images: [17, 18] },
-  { client: "shellCorp", title: "The Perfect Dress Shirt, White", images: [25, 26] },
-  { client: "shellCorp", title: "Diamond Back Button Up", images: [27, 28] },
 
   // Puppet Theater: Act V (not on the store yet, so no handles)
   { client: "puppetTheater", title: "Final Enchantment Punk Tee", images: [39, 40] },
