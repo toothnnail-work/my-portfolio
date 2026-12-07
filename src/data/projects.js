@@ -9,7 +9,7 @@ const FULL_ROLE =
 export const CLIENTS = {
   puppetTheater: {
     name: "Puppet Theater",
-    title: "Designer",
+    title: "Head of Marketing - Key Product Designer",
     years: "2024 to now",
     role: FULL_ROLE,
     summary:
