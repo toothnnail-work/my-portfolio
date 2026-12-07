@@ -59,11 +59,10 @@ export const PIECES = [
     note: "Black cotton twill dad hat with a tonal 777 behind the front embroidery and a cotton cigarette loop on the side." },
   { client: "shellCorp", title: "Hot Hand Polo", images: [31, 32, 33, 34], handles: ["hot-hand-polo-domino", "hot-hand-polo-wine-and-cream"],
     note: "6 gauge cotton jacquard knit. I reworked the pattern so the hand graphic held up in the knit, and adjusted the measurements for an athletic build." },
-  { client: "shellCorp", title: "The Perfect Dress Shirt V2 and Three Roses Tie Clip", images: [35, 36], handles: ["the-perfect-dress-shirt-v2-white", "three-roses-tie-clip"] },
+  { client: "shellCorp", title: "The Perfect Dress Shirt V2", images: [36, 35, 26, 25], handles: ["the-perfect-dress-shirt-v2-white"] },
   { client: "shellCorp", title: "Fixer 4.0 Pant", images: [30, 43], handles: ["fixer-4-0-pant-black", "fixer-4-0-pant-navy"],
     note: "Relaxed straight leg in a cotton, nylon and spandex blend, with concealed waistband adjusters, a snake belt loop chain and a different slogan embroidered on each fly." },
   { client: "shellCorp", title: "Double Down RFA Swim Shorts", images: [29], handles: ["double-down-swim-shorts"] },
-  { client: "shellCorp", title: "The Perfect Dress Shirt V2", images: [25, 26], handles: ["the-perfect-dress-shirt-v2-white"] },
   { client: "shellCorp", title: "Diamond Back Button Up", images: [27, 28], handles: ["diamond-back-shortsleeve-shirt"] },
 
   // Shell Corp: All Nighters
