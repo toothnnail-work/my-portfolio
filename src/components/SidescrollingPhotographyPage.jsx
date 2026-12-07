@@ -3,9 +3,9 @@ import SidescrollingPhotoGallery from "./SidescrollingPhotoGallery";
 const BASE =
   "https://jackweaklyportfolio.s3.us-east-2.amazonaws.com/New+Portfolio";
 
-const puppetTheater = Array.from({ length: 38 }, (_, i) => ({
-  src: `${BASE}/Puppet+Theater/${i + 1}.png`,
-  alt: `Puppet Theater ${i + 1}`,
+const puppetTheater = [...Array.from({ length: 10 }, (_, i) => i + 39), ...Array.from({ length: 38 }, (_, i) => i + 1)].map((n) => ({
+  src: `${BASE}/Puppet+Theater/${n}.png`,
+  alt: `Puppet Theater ${n}`,
 }));
 
 // Newest images (30 to 43) are shown first, then 1 to 24.
