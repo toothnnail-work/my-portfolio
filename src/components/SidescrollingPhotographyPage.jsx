@@ -36,16 +36,16 @@ export default function EcomPhotographs() {
       <h2 className="text-4xl font-semibold mb-6 ml-2">Cut And Sew</h2>
 
       <h4 className="text-xl font-semibold mb-4 ml-2">Puppet Theater</h4>
-      <SidescrollingPhotoGallery photos={puppetTheater} />
+      <SidescrollingPhotoGallery photos={puppetTheater} client="puppetTheater" />
 
       <h4 className="text-xl font-semibold mb-4 ml-2">Shell Corp.</h4>
-      <SidescrollingPhotoGallery photos={shellCorp} />
+      <SidescrollingPhotoGallery photos={shellCorp} client="shellCorp" />
 
       <h4 className="text-xl font-semibold mb-4 ml-2">Rose In Good Faith</h4>
-      <SidescrollingPhotoGallery photos={roseInGoodFaith} />
+      <SidescrollingPhotoGallery photos={roseInGoodFaith} client="roseInGoodFaith" />
 
       <h4 className="text-xl font-semibold mb-4 ml-2">Elizabeth Bay ltd.</h4>
-      <SidescrollingPhotoGallery photos={elizabethBay} />
+      <SidescrollingPhotoGallery photos={elizabethBay} client="elizabethBay" />
     </div>
   );
 }
