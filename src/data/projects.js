@@ -40,6 +40,7 @@ export const CLIENTS = {
     role: FULL_ROLE,
     summary:
       "Womenswear label. The sailor set helped land the brand on Milano Fashion World's emerging brands to watch.",
+    store: "https://elizabethbay.com",
   },
   pleasures: {
     name: "Pleasures Now",
@@ -89,36 +90,53 @@ export const PIECES = [
   { client: "puppetTheater", title: "It Takes a Dojo Punk Tee", images: [47, 48] },
 
   // Puppet Theater: Act IV
-  { client: "puppetTheater", title: "Hanzi Assemblage Longsleeve", images: [1, 2, 3], handles: ["hanzi-assemblage-longsleeve"] },
-  { client: "puppetTheater", title: "Puppet Technologies Punk Tee", images: [6, 7, 8], handles: ["puppet-technologies-punk-tee"] },
-  { client: "puppetTheater", title: "Euro Workers Jacket", images: [9, 10, 11, 12], handles: ["euro-workers-jacket"] },
-  { client: "puppetTheater", title: "Puppet Video Punk Tee", images: [15, 16], handles: ["puppet-video-punk-tee"] },
-  { client: "puppetTheater", title: "Slashed Sweat Short", images: [17, 18, 19, 20], handles: ["slashed-sweat-short"] },
+  { client: "puppetTheater", title: "Hanzi Assemblage Longsleeve", images: [1, 2, 3], handles: ["hanzi-assemblage-longsleeve"],
+    note: "Built to look like two garments taken apart and repaired as one. The artwork is repurposed from vintage West Coast punk flyers, printed at the chest and sleeve, and a light wash adds a few months of wear before it ever ships." },
+  { client: "puppetTheater", title: "Puppet Technologies Punk Tee", images: [6, 7, 8], handles: ["puppet-technologies-punk-tee"],
+    note: "Company merch for Puppet Technologies. Boxy, cropped and cap sleeved, with a heavy wash that fakes years of wear, then distressed and finished by hand." },
+  { client: "puppetTheater", title: "Euro Workers Jacket", images: [9, 10, 11, 12], handles: ["euro-workers-jacket"],
+    note: "Our luxury take on the Carhartt work jacket. Branded two way zip and hardware, a reinforced contrast collar, embroidered branding at the chest, and an adjustable bondage strap across the back to set the fit." },
+  { client: "puppetTheater", title: "Puppet Video Punk Tee", images: [15, 16], handles: ["puppet-video-punk-tee"],
+    note: "The Puppet Video logo on our boxy, cropped punk tee. Washed until it looks like it lived behind a rental counter, then distressed by hand." },
+  { client: "puppetTheater", title: "Slashed Sweat Short", images: [17, 18, 19, 20], handles: ["slashed-sweat-short"],
+    note: "Seven artwork patches, each printed on its own piece of cotton and sewn on one at a time. Heavyweight French terry, slash pockets, and a hem that lands just below the knee." },
   { client: "puppetTheater", title: "Flared Bondage Work Trouser", images: [25, 26, 27], handles: ["flared-bondage-work-trouser"],
-    note: "Branded hardware, asymmetric pockets with tonal embroidery, contrast belt loops, a side welt zip pocket, a snap bandolier strap and an internal toggle that takes the fit from straight to flared." },
+    note: "Straight leg until you cinch it. Branded bondage straps and elastic toggles at the knee pull it into a full flare. Heavy duty cotton, branded hardware, asymmetric rear pockets, contrast panels and a zip pocket at the waist." },
 
   // Puppet Theater: Act III
-  { client: "puppetTheater", title: "Custodian Work Shirt", images: [4, 5], handles: ["custodian-work-shirt"] },
-  { client: "puppetTheater", title: "Technician Cap in Washed Blue", images: [13, 14], handles: ["technician-cap-in-washed-blue"] },
-  { client: "puppetTheater", title: "All Drama Panel Tee", images: [30, 31], handles: ["all-drama-panel-tee"] },
-  { client: "puppetTheater", title: "Dreamland Longsleeve", images: [32, 33, 34], handles: ["dreamland-longsleeve"] },
-  { client: "puppetTheater", title: "Punk Wash Sweatsuit", images: [35, 36], handles: ["punk-wash-sweatsuit-top", "punk-wash-sweatsuit-bottom"] },
-  { client: "puppetTheater", title: "Gruppo Teatro Punk Tee", images: [37, 38], handles: ["gruppo-teatro-cropped-tee"] },
+  { client: "puppetTheater", title: "Custodian Work Shirt", images: [4, 5], handles: ["custodian-work-shirt"],
+    note: "The work shirt, worn day in and day out until it has a personality. A heavy wash and dye effect skip the years of wear. Boxy and cropped, with CUSTODIAN patches and embroidery up front." },
+  { client: "puppetTheater", title: "Technician Cap in Washed Blue", images: [13, 14], handles: ["technician-cap-in-washed-blue"],
+    note: "Puppet Theater's take on corporate merch. An old dad cap with tech logos and Custodian iconography, washed hard and distressed by hand." },
+  { client: "puppetTheater", title: "All Drama Panel Tee", images: [30, 31], handles: ["all-drama-panel-tee"],
+    note: "A twist on the classic tee. An extra panel between body and sleeve gives it a more natural shape, and the unfinished hem rolls a little on its own." },
+  { client: "puppetTheater", title: "Dreamland Longsleeve", images: [32, 33, 34], handles: ["dreamland-longsleeve"],
+    note: "Artwork at the chest, both sleeves and the back. Boxy fit with a split hem and a slightly longer back." },
+  { client: "puppetTheater", title: "Punk Wash Sweatsuit", images: [35, 36], handles: ["punk-wash-sweatsuit-top", "punk-wash-sweatsuit-bottom"],
+    note: "Inspired by sports culture and the trouble that tends to follow it. Allover leopard French terry with a velvet tuxedo stripe running hood to wrist." },
+  { client: "puppetTheater", title: "Gruppo Teatro Punk Tee", images: [37, 38], handles: ["gruppo-teatro-cropped-tee"],
+    note: "The Puppet Theater cross, front and back, in a crack print that looks old on day one. Ash, boxy and cropped, distressed by hand." },
 
   // Puppet Theater: Past Designs (older drops)
-  { client: "puppetTheater", title: "Piped Lux Club Shorts", images: [21, 22, 23, 24], handles: ["piped-lux-club-shorts-black", "piped-lux-club-shorts-white"] },
+  { client: "puppetTheater", title: "Piped Lux Club Shorts", images: [21, 22, 23, 24], handles: ["piped-lux-club-shorts-black", "piped-lux-club-shorts-white"],
+    note: "A luxury gym short. Mesh lined, contrast piped, heavy drawstrings, and logos that match the NRG jersey so the kit mixes home and away." },
 
   // Puppet Theater: Past Designs (no store links)
   { client: "puppetTheater", title: "Pseudo Graffiti Ringer Tee", images: [28, 29] },
 
   // Elizabeth Bay
-  { client: "elizabethBay", title: "Sailor Set", images: [18, 19, 20],
-    note: "The nautical set that helped land the brand on Milano Fashion World's emerging brands to watch." },
-  { client: "elizabethBay", title: "Notebook Longsleeve", images: [11, 12] },
-  { client: "elizabethBay", title: "Physical Touch Tee and Shorts", images: [13, 14, 15] },
-  { client: "elizabethBay", title: "Quality Time Tee", images: [16, 17] },
-  { client: "elizabethBay", title: "Late Checkout Set", images: [1, 2, 3, 4] },
-  { client: "elizabethBay", title: "The Perfect Airport Set", images: [5, 6, 7, 8, 9, 10] },
+  { client: "elizabethBay", title: "Sailor Set", images: [18, 19, 20], handles: ["sailor-set-top", "sailor-set-bottom"],
+    note: "For lounging on deck and causing a scene at the marina. 100% cotton and questionably seaworthy. The set that landed the brand on Milano Fashion World's emerging brands to watch." },
+  { client: "elizabethBay", title: "Words of Affirmation Notebook Tee", images: [11, 12], handles: ["words-of-affirmation-notebook-tee"],
+    note: "A wearable love letter. Slim fit, three quarter sleeves and an allover notebook page graphic." },
+  { client: "elizabethBay", title: "Physical Touch Tee and Shorts", images: [13, 14, 15], handles: ["physical-touch-tee-1", "physical-touch-shorts-1"],
+    note: "The tee says Be Mine from at least a foot away. The shorts say you can look, but you can't touch. Boxy slub cotton on top, fitted stretch cotton at a cheeky length below." },
+  { client: "elizabethBay", title: "Quality Time Tee", images: [16, 17], handles: ["cutout-ribbon-fitted-tee-chocolate-cherry"],
+    note: "Slim fit with cutouts at both shoulders and one hip, each tied with an adjustable ribbon." },
+  { client: "elizabethBay", title: "Late Checkout Set", images: [1, 2, 3, 4],
+    note: "Plaid bloomers with lace trim and pockets, and a top to match. Made for staying in a little longer." },
+  { client: "elizabethBay", title: "The Perfect Airport Set", images: [5, 6, 7, 8, 9, 10],
+    note: "Made for main character travel, whatever your boarding group. Heavyweight, pre distressed cotton with a custom Pont Neuf print, a vintage wash and embroidery along the cuff seam." },
 
   // Rose In Good Faith
   { client: "roseInGoodFaith", title: "InuYasha 25th Anniversary Collaboration", images: [1, 2, 3, 4, 5] },
